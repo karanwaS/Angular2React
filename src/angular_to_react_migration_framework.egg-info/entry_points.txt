@@ -1,0 +1,2 @@
+[console_scripts]
+angular-react-migrate = code_migration_framework.cli:main
